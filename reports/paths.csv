@@ -1,0 +1,13 @@
+depth,launch,capture,timed,start,end,delay_ns
+3,posedge $glbnet$clk$TRELLIS_IO_IN,posedge $glbnet$clk$TRELLIS_IO_IN,internal,fifo.rd_ptr_LUT4_C_Z_TRELLIS_FF_DI,crc.crc_error_TRELLIS_FF_Q,15.901
+3,<async>,<async>,external budget unknown,m_ready$tr_io,s_ready$tr_io,7.588
+3,<async>,posedge $glbnet$clk$TRELLIS_IO_IN,external budget unknown,m_ready$tr_io,crc_value_TRELLIS_FF_Q_29,11.873
+3,posedge $glbnet$clk$TRELLIS_IO_IN,<async>,external budget unknown,fifo.rd_ptr_LUT4_C_Z_TRELLIS_FF_DI,m_expected[27]$tr_io,8.385
+16,posedge $glbnet$clk$TRELLIS_IO_IN,posedge $glbnet$clk$TRELLIS_IO_IN,internal,fifo.rd_ptr_TRELLIS_FF_Q_3_DI_LUT4_C_Z_TRELLIS_FF_DI,crc.crc_error_TRELLIS_FF_Q,16.664
+16,<async>,<async>,external budget unknown,rst$tr_io,s_ready$tr_io,7.627
+16,<async>,posedge $glbnet$clk$TRELLIS_IO_IN,external budget unknown,rst$tr_io,crc_value_TRELLIS_FF_Q_22,14.314
+16,posedge $glbnet$clk$TRELLIS_IO_IN,<async>,external budget unknown,fifo.mem.0.0_RAD_1_TRELLIS_FF_Q,m_expected[28]$tr_io,8.505
+64,posedge $glbnet$clk$TRELLIS_IO_IN,posedge $glbnet$clk$TRELLIS_IO_IN,internal,fifo.mem.0.0,crc.crc_error_TRELLIS_FF_Q,19.843
+64,<async>,<async>,external budget unknown,rst$tr_io,s_ready$tr_io,15.193
+64,<async>,posedge $glbnet$clk$TRELLIS_IO_IN,external budget unknown,rst$tr_io,fifo.mem.0.0_DOA3_TRELLIS_FF_Q_2,14.802
+64,posedge $glbnet$clk$TRELLIS_IO_IN,<async>,external budget unknown,fifo.mem.0.1,m_expected[12]$tr_io,13.587

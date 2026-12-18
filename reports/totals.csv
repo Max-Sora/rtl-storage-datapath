@@ -1,0 +1,4 @@
+depth,cycles,mid_reset,flushed,empty,full,both,empty_offer,full_replace,stall,backpressure,wr_wrap,rd_wrap,push,pop,bad_mask,bypass,checked,crc_errors,tail2,tail3,tail1,tail4,end_queued,pending_beats,drain_pops,final_count
+3,10000,19,39,45,9286,6266,20,5884,3483,3189,2164,2134,6511,6442,0,200,787,112,204,207,202,174,30,24,54,0
+16,10000,18,170,32,8711,6198,18,5536,3557,2975,407,387,6710,6381,0,193,809,123,219,204,203,183,159,29,188,0
+64,10000,18,649,32,6826,5778,17,4249,3973,2419,104,84,7254,5965,0,180,711,108,182,175,203,151,640,59,699,0
